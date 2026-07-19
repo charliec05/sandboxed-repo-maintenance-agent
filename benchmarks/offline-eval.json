@@ -1,0 +1,31 @@
+{
+  "cases": 3,
+  "elapsed_ms": 1719,
+  "evaluation": "deterministic offline regression",
+  "pass_rate": 1.0,
+  "passed": 3,
+  "results": [
+    {
+      "elapsed_ms": 530,
+      "name": "zero_denominator",
+      "status": "completed",
+      "tests_passed": true,
+      "tool_calls": 4
+    },
+    {
+      "elapsed_ms": 550,
+      "name": "stable_slug",
+      "status": "completed",
+      "tests_passed": true,
+      "tool_calls": 4
+    },
+    {
+      "elapsed_ms": 553,
+      "name": "port_range",
+      "status": "completed",
+      "tests_passed": true,
+      "tool_calls": 4
+    }
+  ],
+  "total_tool_calls": 12
+}
